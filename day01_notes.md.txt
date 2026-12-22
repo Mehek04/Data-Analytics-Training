@@ -1,0 +1,71 @@
+
+# Day 01 - Python Lists
+Date: 22 December 2026
+Task ID: DA-PY-001
+
+## 1. Topics Learned
+
+- Creating Python lists
+- Positive and negative indexing
+- List slicing
+- Iterating through lists
+- List modification methods
+- Built-in list functions
+- List comprehension
+
+## 2. Five Findings
+
+### Finding 1: Invalid Sales
+The dataset contained two invalid entries:
+- -500
+- 0
+
+I separated invalid entries using list comprehension
+without modifying the original sales list.
+
+### Finding 2: Overall Performance
+Total valid sales were Rs. 2,80,200.
+Average valid daily sales were Rs. 23,350.
+
+### Finding 3: Best and Worst Days
+Day 12 recorded the highest valid sales of Rs. 33,000.
+Day 7 recorded the lowest valid sales of Rs. 15,600.
+
+### Finding 4: Weekly Comparison
+Week 1 total: Rs. 1,35,400.
+Week 2 total: Rs. 1,44,800.
+
+Week 2 performed better by Rs. 9,400.
+
+### Finding 5: Target Performance
+Days 1, 3, 7, 11 and 14
+recorded valid sales below the Rs. 20,000 target.
+
+## 3. Reference vs Copy
+
+When we assign b = a, both variables refer
+to the same list object.
+
+Therefore, modifying b also changes a.
+
+When we assign b = a.copy(), Python creates
+a separate shallow copy of the list.
+
+Therefore, modifying b does not modify a.
+
+## 4. Important Methods
+
+- append(): Adds an element at the end.
+- insert(): Adds an element at a specified position.
+- remove(): Removes a specified value.
+- pop(): Removes and returns an element.
+- sort(): Sorts the original list.
+- sorted(): Returns a new sorted list.
+
+## 5. Business Conclusion
+
+Week 2 performed better than Week 1.
+The store recorded 12 valid sales days
+and 2 rejected entries.
+
+The original sales data remained unchanged.
